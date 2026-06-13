@@ -1,0 +1,17 @@
+[
+  { "name": "Halte Bis Ngabean", "latitude": -7.80367, "longitude": 110.35639 },
+  { "name": "Halte Bis Malioboro", "latitude": -7.79722, "longitude": 110.37083 },
+  { "name": "Halte Bis Tugu", "latitude": -7.78250, "longitude": 110.36750 },
+  { "name": "Halte Bis Giwangan", "latitude": -7.82100, "longitude": 110.36700 },
+  { "name": "Halte Bis Janti", "latitude": -7.88200, "longitude": 110.40700 },
+  { "name": "Halte Bis Wates", "latitude": -7.78750, "longitude": 110.30700 },
+  { "name": "Halte Bis Prambanan", "latitude": -7.75250, "longitude": 110.49100 },
+  { "name": "Halte Bis Kotagede", "latitude": -7.81800, "longitude": 110.38400 },
+  { "name": "Halte Bis Sleman", "latitude": -7.74300, "longitude": 110.42100 },
+  { "name": "Halte Bis Maguwo", "latitude": -7.77000, "longitude": 110.40900 },
+  { "name": "Halte Bis Bantul", "latitude": -7.92000, "longitude": 110.37900 },
+  { "name": "Halte Bis Kasihan", "latitude": -7.93500, "longitude": 110.37700 },
+  { "name": "Halte Bis Sewon", "latitude": -7.94000, "longitude": 110.40100 },
+  { "name": "Halte Bis Depok", "latitude": -7.87000, "longitude": 110.39500 },
+  { "name": "Halte Bis Ngemplak", "latitude": -7.72700, "longitude": 110.40200 }
+]
